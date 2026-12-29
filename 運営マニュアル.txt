@@ -12,7 +12,7 @@
 -----------------------------------------------------
 PowerShell（またはターミナル）で以下を実行:
 
-    cd C:\Users\user\yeg-tourney-bot
+    cd （yeg-tourney-bot を置いたフォルダ）
     python bot.py
 
 「ログイン成功: ...」と表示されれば起動完了。
